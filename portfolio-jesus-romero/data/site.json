@@ -8,5 +8,9 @@
     "instagram": "#",
     "behance": "#",
     "artstation": "#"
+  },
+  "media": {
+    "welcomeArtUrl": "https://placehold.co/1000x1100/111111/ffffff?text=Welcome+Art",
+    "portraitUrl": "https://placehold.co/900x1100/111111/ffffff?text=Portrait"
   }
 }
