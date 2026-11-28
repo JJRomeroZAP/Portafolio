@@ -17,13 +17,16 @@
     "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
     "images": [
       {
-        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/Gooliope%20G3%20Design.png"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+01",
+        "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+02"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+02",
+        "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+03"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+03",
+        "type": "image"
       }
     ]
   },
@@ -45,41 +48,16 @@
     "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
     "images": [
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+01"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+01",
+        "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+02"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+02",
+        "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+03"
-      }
-    ]
-  },
-  {
-    "id": "3d-001",
-    "title": "Soft Machine",
-    "category": "3d",
-    "categoryLabel": "Modelado 3D",
-    "year": "2025",
-    "mark": "03",
-    "accent": "#ffbf16",
-    "background": "#dededb",
-    "role": "3D / Look development",
-    "tools": [
-      "Blender",
-      "Photoshop"
-    ],
-    "description": "Estudio de volumen y materiales para un objeto-personaje de lenguaje gráfico simple.",
-    "story": "Placeholder de proyecto 3D. El backend podrá entregar rutas a renders, turnarounds y breakdowns del proceso.",
-    "images": [
-      {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Soft+Machine+01"
-      },
-      {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Soft+Machine+02"
-      },
-      {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Soft+Machine+03"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+03",
+        "type": "image"
       }
     ]
   },
@@ -101,10 +79,12 @@
     "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
     "images": [
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Tiny+Motion+01"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Tiny+Motion+01",
+        "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Tiny+Motion+02"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Tiny+Motion+02",
+        "type": "image"
       }
     ]
   },
@@ -126,10 +106,12 @@
     "story": "Placeholder pensado para probar una galería con imágenes de proporciones variables y una descripción editorial.",
     "images": [
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Color+Stories+01"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Color+Stories+01",
+        "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Color+Stories+02"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Color+Stories+02",
+        "type": "image"
       }
     ]
   },
@@ -151,10 +133,12 @@
     "story": "Placeholder para una serie de personajes. El sistema soporta tantos proyectos como entregue la API.",
     "images": [
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Odd+Friends+01"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Odd+Friends+01",
+        "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Odd+Friends+02"
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Odd+Friends+02",
+        "type": "image"
       }
     ]
   }

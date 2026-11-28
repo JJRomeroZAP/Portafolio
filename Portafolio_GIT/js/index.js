@@ -13,7 +13,6 @@ const categories = [
   { id: 'all', label: 'Todo' },
   { id: 'illustration', label: 'Ilustración' },
   { id: 'character-design', label: 'Diseño de Personaje' },
-  { id: '3d', label: 'Modelado 3D' },
   { id: 'animation', label: 'Animación' }
 ];
 

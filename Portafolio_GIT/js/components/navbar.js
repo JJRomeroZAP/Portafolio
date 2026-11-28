@@ -15,7 +15,6 @@ export async function renderNavbar() {
           <div class="work-menu">
             <a href="index.html?category=illustration#work" data-work-category="illustration">Ilustración</a>
             <a href="index.html?category=character-design#work" data-work-category="character-design">Diseño de Personaje</a>
-            <a href="index.html?category=3d#work" data-work-category="3d">Modelado 3D</a>
             <a href="index.html?category=animation#work" data-work-category="animation">Animación</a>
           </div>
         </div>

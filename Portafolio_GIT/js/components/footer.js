@@ -12,7 +12,7 @@ export function renderFooter() {
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
         </div>
-        <div class="footer-meta"><span>© 2026</span><span>Illustration · Character · 3D · Animation</span></div>
+        <div class="footer-meta"><span>© 2026</span><span>Illustration · Character · Animation</span></div>
       </div>
     </footer>`;
 }

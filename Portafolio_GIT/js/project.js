@@ -13,15 +13,33 @@ const id = getQueryParam('id');
 const project = id ? await ProjectService.getById(id).catch(() => null) : null;
 const view = qs('#project-view');
 
+const normalizeMedia = (media = {}) => ({
+  type: media.type === 'video' ? 'video' : media.type === 'gif' ? 'gif' : 'image',
+  url: media.url || '',
+  poster: media.poster || ''
+});
+
+const mediaMarkup = (media, projectTitle, index, context = 'image') => {
+  const item = normalizeMedia(media);
+  const label = `${projectTitle} — ${context} ${index + 1}`;
+  if (!item.url) return '';
+
+  if (item.type === 'video') {
+    return `<video class="project-media__video" src="${escapeHTML(item.url)}" ${item.poster ? `poster="${escapeHTML(item.poster)}"` : ''} controls playsinline preload="metadata" aria-label="${escapeHTML(label)}"></video>`;
+  }
+
+  return `<img src="${escapeHTML(item.url)}" alt="${escapeHTML(label)}" loading="lazy">`;
+};
+
 if (!project) {
   view.innerHTML = `<section class="error-view"><p class="eyebrow">Proyecto</p><h1>No encontrado.</h1><a class="button button--dark" href="index.html#work">Volver a la galería ↩</a></section>`;
 } else {
-  const images = project.images || [];
-  const coverUrl = images[0]?.url || '';
-  const imageMarkup = images.map((image, index) => `
-    <figure class="project-image">
-      <button class="project-image__button" type="button" data-lightbox-index="${index}" aria-label="Ver imagen ${index + 1} en pantalla completa">
-        <img src="${escapeHTML(image.url)}" alt="${escapeHTML(project.title)} — imagen ${index + 1}" loading="lazy">
+  const media = (project.images || []).map(normalizeMedia);
+  const cover = media[0];
+  const imageMarkup = media.map((item, index) => `
+    <figure class="project-image project-image--${item.type}">
+      <button class="project-image__button" type="button" data-lightbox-index="${index}" aria-label="Ver ${item.type === 'video' ? 'video' : 'imagen'} ${index + 1} en el carrusel">
+        ${mediaMarkup(item, project.title, index)}
       </button>
     </figure>
   `).join('');
@@ -34,7 +52,7 @@ if (!project) {
         <div class="project-meta__item"><span class="project-meta__label">Role</span><span class="project-meta__value">${escapeHTML(project.role)}</span></div>
       </div>
     </section>
-    ${coverUrl ? `<button class="project-cover reveal" type="button" data-lightbox-index="0" aria-label="Ver portada de ${escapeHTML(project.title)} en pantalla completa"><img src="${escapeHTML(coverUrl)}" alt="${escapeHTML(project.title)} — portada"></button>` : ''}
+    ${cover?.url ? `<button class="project-cover reveal project-cover--${cover.type}" type="button" data-lightbox-index="0" aria-label="Ver portada de ${escapeHTML(project.title)} en el carrusel">${mediaMarkup(cover, project.title, 0, 'portada')}</button>` : ''}
     <section class="project-content reveal"><p>${escapeHTML(project.story)}</p><div class="project-images">${imageMarkup}</div></section>
     <nav class="project-nav"><a href="index.html#work">← Todos los proyectos</a><a href="contact.html">Hablemos →</a></nav>`;
 }
@@ -50,13 +68,16 @@ lightbox.innerHTML = `
     <button class="project-lightbox__close" type="button" aria-label="Cerrar" data-lightbox-close>×</button>
     <button class="project-lightbox__prev" type="button" aria-label="Imagen anterior">←</button>
     <figure class="project-lightbox__figure">
-      <div class="project-lightbox__viewport" tabindex="0" aria-label="Imagen ampliable. Usa la rueda del mouse o los botones para hacer zoom; arrastra para moverla.">
+      <div class="project-lightbox__viewport" tabindex="0" aria-label="Contenido del proyecto. Usa la rueda del mouse o los botones para hacer zoom en imágenes; los videos no permiten zoom.">
         <img class="project-lightbox__image" alt="">
+        <video class="project-lightbox__video" controls playsinline preload="metadata"></video>
       </div>
       <div class="project-lightbox__toolbar" aria-label="Controles de zoom">
-        <button class="project-lightbox__zoom-out" type="button" aria-label="Alejar">−</button>
-        <button class="project-lightbox__zoom-reset" type="button" aria-label="Restablecer zoom">100%</button>
-        <button class="project-lightbox__zoom-in" type="button" aria-label="Acercar">+</button>
+        <div class="project-lightbox__zoom-controls">
+          <button class="project-lightbox__zoom-out" type="button" aria-label="Alejar">−</button>
+          <button class="project-lightbox__zoom-reset" type="button" aria-label="Restablecer zoom">100%</button>
+          <button class="project-lightbox__zoom-in" type="button" aria-label="Acercar">+</button>
+        </div>
         <figcaption class="project-lightbox__counter"></figcaption>
       </div>
     </figure>
@@ -64,9 +85,11 @@ lightbox.innerHTML = `
   </div>`;
 document.body.appendChild(lightbox);
 
-const galleryImages = project?.images || [];
+const galleryMedia = project?.images?.map(normalizeMedia) || [];
 const viewport = lightbox.querySelector('.project-lightbox__viewport');
 const imageEl = lightbox.querySelector('.project-lightbox__image');
+const videoEl = lightbox.querySelector('.project-lightbox__video');
+const zoomControls = lightbox.querySelector('.project-lightbox__zoom-controls');
 let zoom = 1;
 let panX = 0;
 let panY = 0;
@@ -97,14 +120,40 @@ const setZoom = (nextZoom, originX = 0, originY = 0) => {
   applyTransform();
 };
 
+const updateLightboxMedia = (index) => {
+  const item = galleryMedia[index];
+  const isVideo = item.type === 'video';
+  imageEl.hidden = isVideo;
+  videoEl.hidden = !isVideo;
+  zoomControls.hidden = isVideo;
+
+  videoEl.pause();
+  videoEl.removeAttribute('src');
+  videoEl.load();
+
+  if (isVideo) {
+    videoEl.src = item.url;
+    if (item.poster) videoEl.poster = item.poster;
+    else videoEl.removeAttribute('poster');
+    videoEl.currentTime = 0;
+    viewport.classList.add('is-video');
+    viewport.classList.remove('is-image');
+    viewport.style.cursor = 'default';
+  } else {
+    imageEl.src = item.url;
+    imageEl.alt = `${project.title} — imagen ${index + 1}`;
+    viewport.classList.add('is-image');
+    viewport.classList.remove('is-video');
+    viewport.style.cursor = 'zoom-in';
+  }
+};
+
 const openLightbox = (index = 0) => {
-  if (!galleryImages.length) return;
-  const safeIndex = (index + galleryImages.length) % galleryImages.length;
+  if (!galleryMedia.length) return;
+  const safeIndex = (index + galleryMedia.length) % galleryMedia.length;
   lightbox.dataset.index = String(safeIndex);
-  const image = galleryImages[safeIndex];
-  imageEl.src = image.url;
-  imageEl.alt = `${project.title} — imagen ${safeIndex + 1}`;
-  lightbox.querySelector('.project-lightbox__counter').textContent = `${String(safeIndex + 1).padStart(2, '0')} / ${String(galleryImages.length).padStart(2, '0')}`;
+  updateLightboxMedia(safeIndex);
+  lightbox.querySelector('.project-lightbox__counter').textContent = `${String(safeIndex + 1).padStart(2, '0')} / ${String(galleryMedia.length).padStart(2, '0')}`;
   resetZoom();
   lightbox.classList.add('is-open');
   lightbox.setAttribute('aria-hidden', 'false');
@@ -115,6 +164,7 @@ const closeLightbox = () => {
   lightbox.classList.remove('is-open');
   lightbox.setAttribute('aria-hidden', 'true');
   document.body.classList.remove('lightbox-open');
+  videoEl.pause();
   imageEl.style.transform = '';
 };
 const moveLightbox = direction => openLightbox(Number(lightbox.dataset.index || 0) + direction);
@@ -129,7 +179,7 @@ lightbox.querySelector('.project-lightbox__zoom-out').addEventListener('click', 
 lightbox.querySelector('.project-lightbox__zoom-reset').addEventListener('click', resetZoom);
 
 viewport.addEventListener('wheel', event => {
-  if (!lightbox.classList.contains('is-open')) return;
+  if (!lightbox.classList.contains('is-open') || galleryMedia[Number(lightbox.dataset.index || 0)]?.type === 'video') return;
   event.preventDefault();
   const rect = viewport.getBoundingClientRect();
   const x = event.clientX - rect.left - rect.width / 2;
@@ -138,7 +188,7 @@ viewport.addEventListener('wheel', event => {
 }, { passive: false });
 
 viewport.addEventListener('pointerdown', event => {
-  if (zoom <= 1) return;
+  if (zoom <= 1 || galleryMedia[Number(lightbox.dataset.index || 0)]?.type === 'video') return;
   dragging = true;
   viewport.setPointerCapture(event.pointerId);
   dragStartX = event.clientX;
@@ -158,6 +208,7 @@ viewport.addEventListener('pointerup', stopDragging);
 viewport.addEventListener('pointercancel', stopDragging);
 
 viewport.addEventListener('dblclick', event => {
+  if (galleryMedia[Number(lightbox.dataset.index || 0)]?.type === 'video') return;
   const rect = viewport.getBoundingClientRect();
   const x = event.clientX - rect.left - rect.width / 2;
   const y = event.clientY - rect.top - rect.height / 2;
@@ -166,10 +217,13 @@ viewport.addEventListener('dblclick', event => {
 
 document.addEventListener('keydown', event => {
   if (!lightbox.classList.contains('is-open')) return;
+  const current = galleryMedia[Number(lightbox.dataset.index || 0)];
   if (event.key === 'Escape') closeLightbox();
   if (event.key === 'ArrowLeft') moveLightbox(-1);
   if (event.key === 'ArrowRight') moveLightbox(1);
-  if (event.key === '+' || event.key === '=') setZoom(zoom + .25);
-  if (event.key === '-' || event.key === '_') setZoom(zoom - .25);
-  if (event.key === '0') resetZoom();
+  if (current?.type !== 'video') {
+    if (event.key === '+' || event.key === '=') setZoom(zoom + .25);
+    if (event.key === '-' || event.key === '_') setZoom(zoom - .25);
+    if (event.key === '0') resetZoom();
+  }
 });

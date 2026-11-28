@@ -46,3 +46,11 @@ body.lightbox-open { overflow: hidden; }
 @media (max-width: 800px) { .project-lightbox__toolbar { gap: 4px; } .project-lightbox__counter { margin-left: 8px; } }
 
 @media (max-width: 800px) { .project-lightbox__viewport { padding: 48px 8px; } .project-lightbox__image { max-width: 82vw; max-height: 72vh; } }
+.project-image--video .project-media__video { width: 100%; height: auto; display: block; background: #000; }
+.project-cover--video { cursor: default; }
+.project-cover--video video { width: 100%; height: auto; display: block; }
+.project-lightbox__video { max-width: 78vw; max-height: 74vh; width: auto; height: auto; display: block; background: #000; box-shadow: 0 18px 70px rgba(0,0,0,.45); }
+.project-lightbox__video[hidden], .project-lightbox__image[hidden], .project-lightbox__zoom-controls[hidden] { display: none; }
+.project-lightbox__viewport.is-video { cursor: default !important; }
+.project-lightbox__viewport.is-video { touch-action: auto; }
+@media (max-width: 800px) { .project-lightbox__video { max-width: 82vw; max-height: 72vh; } }
