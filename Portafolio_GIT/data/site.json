@@ -10,7 +10,7 @@
     "artstation": "#"
   },
   "media": {
-    "welcomeArtUrl": "https://placehold.co/1000x1100/111111/ffffff?text=Welcome+Art",
-    "portraitUrl": "https://placehold.co/900x1100/111111/ffffff?text=Portrait"
+    "welcomeArtUrl": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_03_01.jpg",
+    "portraitUrl": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/prof_01.jpg"
   }
 }

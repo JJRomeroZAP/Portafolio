@@ -1,144 +1,338 @@
 [
   {
-    "id": "character-001",
-    "title": "Creature Notes",
-    "category": "character-design",
-    "categoryLabel": "Diseño de Personaje",
-    "year": "2026",
-    "mark": "01",
-    "accent": "#ffbf16",
-    "background": "#171717",
-    "role": "Character design / Illustration",
-    "tools": [
-      "Photoshop",
-      "Procreate"
-    ],
-    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
-    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
-    "images": [
-      {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+01",
-        "type": "image"
-      },
-      {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+02",
-        "type": "image"
-      },
-      {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+03",
-        "type": "image"
-      }
-    ]
-  },
-  {
     "id": "illustration-001",
-    "title": "Nocturnal Atlas",
+    "title": "Demo Day Poster",
     "category": "illustration",
     "categoryLabel": "Ilustración",
     "year": "2026",
-    "mark": "02",
+    "mark": "",
     "accent": "#2798e8",
     "background": "#2798e8",
     "role": "Illustration",
     "tools": [
-      "Photoshop",
-      "Procreate"
+      "Photoshop"
     ],
     "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
     "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
     "images": [
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+01",
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_04_01.jpg",
         "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+02",
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_04_02.jpg",
         "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+03",
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_04_03.jpg",
         "type": "image"
       }
     ]
   },
-  {
-    "id": "animation-001",
-    "title": "Tiny Motion",
-    "category": "animation",
-    "categoryLabel": "Animación",
-    "year": "2025",
-    "mark": "04",
-    "accent": "#2798e8",
-    "background": "#171717",
-    "role": "Animation / Motion design",
-    "tools": [
-      "After Effects",
-      "Photoshop"
-    ],
-    "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
-    "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
-    "images": [
-      {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Tiny+Motion+01",
-        "type": "image"
-      },
-      {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Tiny+Motion+02",
-        "type": "image"
-      }
-    ]
-  },
-  {
+    {
     "id": "illustration-002",
-    "title": "Color Stories",
+    "title": "Wenclair",
     "category": "illustration",
     "categoryLabel": "Ilustración",
-    "year": "2025",
-    "mark": "05",
-    "accent": "#171717",
-    "background": "#ffbf16",
+    "year": "2026",
+    "mark": "",
+    "accent": "#2798e8",
+    "background": "#2798e8",
     "role": "Illustration",
     "tools": [
-      "Procreate",
       "Photoshop"
     ],
-    "description": "Estudios de color y composición para escenas con narrativa visual inmediata.",
-    "story": "Placeholder pensado para probar una galería con imágenes de proporciones variables y una descripción editorial.",
+    "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
+    "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
     "images": [
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Color+Stories+01",
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_02_01.jpg",
         "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Color+Stories+02",
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_02_02.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_02_03.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "id": "character-001",
+    "title": "El Canto del Tecolote Characters",
+    "category": "character-design",
+    "categoryLabel": "Diseño de Personaje",
+    "year": "2026",
+    "mark": "",
+    "accent": "#ffbf16",
+    "background": "#171717",
+    "role": "Character design",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
+    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_01_01.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_01_02.jpg",
         "type": "image"
       }
     ]
   },
   {
     "id": "character-002",
-    "title": "Odd Friends",
+    "title": "Young Blood Characters",
     "category": "character-design",
     "categoryLabel": "Diseño de Personaje",
-    "year": "2024",
-    "mark": "06",
+    "year": "2026",
+    "mark": "",
     "accent": "#ffbf16",
-    "background": "#2798e8",
+    "background": "#171717",
     "role": "Character design",
     "tools": [
-      "Procreate",
       "Photoshop"
     ],
-    "description": "Parejas de personajes construidas a partir de contraste de forma y personalidad.",
-    "story": "Placeholder para una serie de personajes. El sistema soporta tantos proyectos como entregue la API.",
+    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
+    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
     "images": [
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Odd+Friends+01",
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_03_01.jpg",
         "type": "image"
       },
       {
-        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Odd+Friends+02",
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_03_02.jpg",
         "type": "image"
+      }
+    ]
+  },
+  {
+    "id": "illustration-003",
+    "title": "Olivia Rodrigo The Cure",
+    "category": "illustration",
+    "categoryLabel": "Ilustración",
+    "year": "2026",
+    "mark": "",
+    "accent": "#2798e8",
+    "background": "#2798e8",
+    "role": "Illustration",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
+    "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_01_01.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_01_02.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_01_03.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "id": "character-003",
+    "title": "Donde Estas Character",
+    "category": "character-design",
+    "categoryLabel": "Diseño de Personaje",
+    "year": "2026",
+    "mark": "",
+    "accent": "#ffbf16",
+    "background": "#171717",
+    "role": "Character design",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
+    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_02_01.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_02_02.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "id": "illustration-004",
+    "title": "Portrait of Guinevere",
+    "category": "illustration",
+    "categoryLabel": "Ilustración",
+    "year": "2026",
+    "mark": "",
+    "accent": "#2798e8",
+    "background": "#2798e8",
+    "role": "Illustration",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
+    "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_03_01.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_03_02.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_03_03.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "id": "animation-001",
+    "title": "Walking the Line Rough",
+    "category": "animation",
+    "categoryLabel": "Animación",
+    "year": "2025",
+    "mark": "",
+    "accent": "#2798e8",
+    "background": "#171717",
+    "role": "Animation",
+    "tools": [
+      "Toon Boom Harmony"
+    ],
+    "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
+    "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_03.mp4",
+        "type": "video",
+        "poster": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_03_poster.png",
+        "previewStart": 9,
+        "previewDuration": 6
+      }
+    ]
+  },
+    {
+    "id": "character-004",
+    "title": "Walking the Line Characters",
+    "category": "character-design",
+    "categoryLabel": "Diseño de Personaje",
+    "year": "2025",
+    "mark": "",
+    "accent": "#ffbf16",
+    "background": "#171717",
+    "role": "Character design",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
+    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_05_01.png",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_05_02.png",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_05_03.png",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "id": "character-005",
+    "title": "Sol y Luna Characters",
+    "category": "character-design",
+    "categoryLabel": "Diseño de Personaje",
+    "year": "2025",
+    "mark": "",
+    "accent": "#ffbf16",
+    "background": "#171717",
+    "role": "Character design",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
+    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_04_01.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_04_02.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_04_03.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_04_04.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "id": "animation-002",
+    "title": "Bomb Devil",
+    "category": "animation",
+    "categoryLabel": "Animación",
+    "year": "2023",
+    "mark": "",
+    "accent": "#2798e8",
+    "background": "#171717",
+    "role": "Animation",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
+    "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_01.mp4",
+        "type": "video",
+        "poster": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_01_poster.png",
+        "previewStart": 4,
+        "previewDuration": 3
+      }
+    ]
+  },
+  {
+    "id": "animation-003",
+    "title": "Practice",
+    "category": "animation",
+    "categoryLabel": "Animación",
+    "year": "2023",
+    "mark": "",
+    "accent": "#2798e8",
+    "background": "#171717",
+    "role": "Animation",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
+    "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_02.mp4",
+        "type": "video",
+        "poster": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_02_poster.png",
+        "previewStart": 1,
+        "previewDuration": 2
       }
     ]
   }
