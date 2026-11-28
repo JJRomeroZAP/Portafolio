@@ -9,13 +9,22 @@
     "accent": "#ffbf16",
     "background": "#171717",
     "role": "Character design / Illustration",
-    "tools": ["Photoshop", "Procreate"],
+    "tools": [
+      "Photoshop",
+      "Procreate"
+    ],
     "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
     "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
     "images": [
-      { "mark": "A", "background": "#ffbf16" },
-      { "mark": "B", "background": "#2798e8" },
-      { "mark": "C", "background": "#171717" }
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/Gooliope%20G3%20Design.png"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+02"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Creature+Notes+03"
+      }
     ]
   },
   {
@@ -28,13 +37,22 @@
     "accent": "#2798e8",
     "background": "#2798e8",
     "role": "Illustration",
-    "tools": ["Photoshop", "Procreate"],
+    "tools": [
+      "Photoshop",
+      "Procreate"
+    ],
     "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
     "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
     "images": [
-      { "mark": "A", "background": "#171717" },
-      { "mark": "B", "background": "#ffffff" },
-      { "mark": "C", "background": "#ffbf16" }
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+01"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+02"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Nocturnal+Atlas+03"
+      }
     ]
   },
   {
@@ -47,13 +65,22 @@
     "accent": "#ffbf16",
     "background": "#dededb",
     "role": "3D / Look development",
-    "tools": ["Blender", "Photoshop"],
+    "tools": [
+      "Blender",
+      "Photoshop"
+    ],
     "description": "Estudio de volumen y materiales para un objeto-personaje de lenguaje gráfico simple.",
     "story": "Placeholder de proyecto 3D. El backend podrá entregar rutas a renders, turnarounds y breakdowns del proceso.",
     "images": [
-      { "mark": "A", "background": "#2798e8" },
-      { "mark": "B", "background": "#dededb" },
-      { "mark": "C", "background": "#171717" }
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Soft+Machine+01"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Soft+Machine+02"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Soft+Machine+03"
+      }
     ]
   },
   {
@@ -66,12 +93,19 @@
     "accent": "#2798e8",
     "background": "#171717",
     "role": "Animation / Motion design",
-    "tools": ["After Effects", "Photoshop"],
+    "tools": [
+      "After Effects",
+      "Photoshop"
+    ],
     "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
     "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
     "images": [
-      { "mark": "A", "background": "#ffbf16" },
-      { "mark": "B", "background": "#2798e8" }
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Tiny+Motion+01"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Tiny+Motion+02"
+      }
     ]
   },
   {
@@ -84,12 +118,19 @@
     "accent": "#171717",
     "background": "#ffbf16",
     "role": "Illustration",
-    "tools": ["Procreate", "Photoshop"],
+    "tools": [
+      "Procreate",
+      "Photoshop"
+    ],
     "description": "Estudios de color y composición para escenas con narrativa visual inmediata.",
     "story": "Placeholder pensado para probar una galería con imágenes de proporciones variables y una descripción editorial.",
     "images": [
-      { "mark": "A", "background": "#171717" },
-      { "mark": "B", "background": "#2798e8" }
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Color+Stories+01"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Color+Stories+02"
+      }
     ]
   },
   {
@@ -102,12 +143,19 @@
     "accent": "#ffbf16",
     "background": "#2798e8",
     "role": "Character design",
-    "tools": ["Procreate", "Photoshop"],
+    "tools": [
+      "Procreate",
+      "Photoshop"
+    ],
     "description": "Parejas de personajes construidas a partir de contraste de forma y personalidad.",
     "story": "Placeholder para una serie de personajes. El sistema soporta tantos proyectos como entregue la API.",
     "images": [
-      { "mark": "A", "background": "#ffffff" },
-      { "mark": "B", "background": "#ffbf16" }
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Odd+Friends+01"
+      },
+      {
+        "url": "https://placehold.co/1600x1600/111111/ffffff?text=Odd+Friends+02"
+      }
     ]
   }
 ]
