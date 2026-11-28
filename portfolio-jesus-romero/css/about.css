@@ -1,0 +1,21 @@
+@import url('./variables.css');
+@import url('./components.css');
+.about-hero { min-height: 72vh; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 90px; padding: 60px 0 110px; }
+.about-hero h1 { margin-bottom: 30px; }
+.about-hero h1 span { color: var(--yellow); }
+.about-hero__copy .lead { max-width: 680px; }
+.portrait-card { min-height: 580px; background: #0d0d0d; border: 1px solid var(--line); position: relative; overflow: hidden; }
+.portrait-card::before { content: ''; position: absolute; width: 72%; aspect-ratio: 1; left: 14%; top: 15%; border: 1px solid rgba(244,189,24,.45); border-radius: 50%; transform: rotate(-12deg); }
+.portrait-card::after { content: ''; position: absolute; width: 42%; aspect-ratio: 1.1; left: 29%; top: 28%; background: #171717; border: 1px solid var(--line); }
+.portrait-card__shape { position: absolute; width: 19%; aspect-ratio: 1; left: 41%; top: 38%; background: var(--blue); opacity: .8; border-radius: 50%; z-index: 2; }
+.portrait-card__label { position: absolute; bottom: 22px; right: 22px; z-index: 3; color: var(--gray-400); font-size: .65rem; font-weight: 300; letter-spacing: .16em; }
+.about-grid { display: grid; grid-template-columns: 1.1fr 1fr .7fr; gap: 60px; padding: 70px 0 130px; border-top: 1px solid var(--line); }
+.info-block h2 { font-size: clamp(2rem, 4vw, 4rem); margin: 0; }
+.info-block p { line-height: 1.6; color: var(--gray-400); }
+.plain-list { list-style: none; padding: 0; margin: 0; line-height: 2; font-weight: 400; color: var(--gray-300); }
+.collaborators { padding-bottom: 100px; }
+.collaborator-track { display: flex; gap: 30px; overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 18px 0; }
+.collaborator { flex: 0 0 auto; color: var(--gray-400); padding: 6px 0; font-weight: 300; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; animation: drift 14s linear infinite; }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(-18px); } }
+@media (max-width: 900px) { .about-hero { grid-template-columns: 1fr; gap: 40px; } .about-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .about-grid { grid-template-columns: 1fr; } .portrait-card { min-height: 430px; } }

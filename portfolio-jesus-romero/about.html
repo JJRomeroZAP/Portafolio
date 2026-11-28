@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="About — Jesús Romero, Illustrator & Character Artist." />
+  <title>About — Jesús Romero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300..700https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swapdisplay=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/about.css" />
+</head>
+<body data-page="about">
+  <div id="ambient-background" aria-hidden="true"></div>
+  <div id="app">
+    <div data-component="navbar"></div>
+    <main>
+      <section class="about-hero section-shell">
+        <div class="about-hero__copy reveal">
+          <p class="eyebrow">About</p>
+          <h1>Ideas que<br><span class="accent-yellow">se vuelven personajes.</span></h1>
+          <p class="lead">Jesús Romero es ilustrador y artista de personajes. Este sitio está pensado como una galería viva: una colección de imágenes, procesos y proyectos que pueden crecer con el tiempo.</p>
+        </div>
+        <div class="portrait-card reveal reveal--delay" aria-label="Placeholder de retrato artístico">
+          <div class="portrait-card__shape"></div>
+          <div class="portrait-card__label">JR / 01</div>
+        </div>
+      </section>
+
+      <section class="about-grid section-shell">
+        <div class="info-block reveal">
+          <p class="eyebrow">Focus</p>
+          <h2>Illustration<br>Character Design<br>3D<br>Animation</h2>
+        </div>
+        <div class="info-block reveal">
+          <p class="eyebrow">Approach</p>
+          <p>La dirección visual mezcla sensibilidad editorial, personajes expresivos y movimiento ambiental. La interfaz deja que el artwork sea el protagonista y utiliza color y animación como acentos.</p>
+        </div>
+        <div class="info-block reveal">
+          <p class="eyebrow">Tools</p>
+          <ul class="plain-list"><li>Photoshop</li><li>Procreate</li><li>Blender / 3D</li><li>After Effects</li><li>Vanilla JavaScript</li></ul>
+        </div>
+      </section>
+
+      <section class="collaborators section-shell reveal">
+        <div class="section-heading"><div><p class="eyebrow">Collaborators</p><h2>Personas y estudios</h2></div></div>
+        <div class="collaborator-track" id="collaborators"></div>
+      </section>
+    </main>
+    <div data-component="footer"></div>
+  </div>
+  <script type="module" src="js/about.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+@import url('./variables.css');
+@import url('./components.css');
+.project-header { width: min(var(--max), calc(100% - 72px)); margin: auto; padding: 70px 0 45px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: end; }
+.project-header h1 { margin: 0 0 20px; }
+.project-header__description { color: var(--gray-400); font-size: 1.05rem; line-height: 1.6; max-width: 620px; }
+.project-meta { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.project-meta__item { border-top: 1px solid var(--line); padding-top: 12px; }
+.project-meta__label { display: block; color: var(--gray-500); font-size: .65rem; text-transform: uppercase; letter-spacing: .14em; font-weight: 300; margin-bottom: 5px; }
+.project-meta__value { font-weight: 400; }
+.project-cover { width: min(var(--max), calc(100% - 72px)); min-height: 78vh; margin: 0 auto 22px; overflow: hidden; position: relative; display: grid; place-items: center; background: #0d0d0d; border: 1px solid var(--line); }
+.project-cover::before { content: ''; width: 45%; aspect-ratio: 1; background: var(--project-accent, #333); opacity: .15; border-radius: 50% 48% 56% 44%; transform: rotate(-14deg); }
+.project-cover::after { content: attr(data-mark); position: absolute; color: rgba(255,255,255,.9); font-size: clamp(6rem, 20vw, 18rem); font-weight: 300; letter-spacing: -.12em; }
+.project-content { width: min(950px, calc(100% - 72px)); margin: 0 auto; padding: 40px 0 100px; }
+.project-content p { font-size: 1.15rem; line-height: 1.7; color: var(--gray-400); }
+.project-images { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 40px; }
+.project-image { aspect-ratio: 1; background: #111; border: 1px solid #1e1e1e; display: grid; place-items: center; font-size: 5rem; font-weight: 300; }
+.project-nav { width: min(var(--max), calc(100% - 72px)); margin: 0 auto 80px; display: flex; justify-content: space-between; gap: 20px; }
+.project-nav a { border-bottom: 1px solid var(--ink); padding-bottom: 8px; font-weight: 300; }
+.error-view { width: min(900px, calc(100% - 72px)); margin: 120px auto; text-align: center; }
+@media (max-width: 800px) { .project-header { grid-template-columns: 1fr; } .project-cover { min-height: 55vh; width: calc(100% - 38px); } .project-content, .project-nav { width: calc(100% - 38px); } .project-images { grid-template-columns: 1fr; } }

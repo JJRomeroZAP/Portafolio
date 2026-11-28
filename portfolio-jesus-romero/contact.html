@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contacto — Jesús Romero." />
+  <title>Contacto — Jesús Romero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300..700https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swapdisplay=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body data-page="contact">
+  <div id="ambient-background" aria-hidden="true"></div>
+  <div id="app">
+    <div data-component="navbar"></div>
+    <main>
+      <section class="contact-hero section-shell">
+        <div class="contact-hero__copy reveal">
+          <p class="eyebrow">Contacto</p>
+          <h1>Let's make<br><span class="accent-blue">something.</span></h1>
+          <p class="lead">Para proyectos de ilustración, diseño de personajes, 3D o animación, escribe y cuéntame qué tienes en mente.</p>
+        </div>
+        <div class="contact-card reveal reveal--delay">
+          <p class="eyebrow">Email</p>
+          <a class="contact-email" href="mailto:hello@jesusromero.art">hello@jesusromero.art</a>
+          <div class="contact-links"><a href="#">Instagram ↗</a><a href="#">Behance ↗</a><a href="#">ArtStation ↗</a></div>
+        </div>
+      </section>
+
+      <section class="contact-form-wrap section-shell reveal">
+        <form class="contact-form" id="contact-form">
+          <label>Nombre<input required name="name" placeholder="Tu nombre" /></label>
+          <label>Email<input required type="email" name="email" placeholder="tu@email.com" /></label>
+          <label>Proyecto<textarea required name="message" rows="6" placeholder="Cuéntame sobre el proyecto..."></textarea></label>
+          <button class="button button--accent" type="submit">Enviar mensaje <span>↗</span></button>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <div data-component="footer"></div>
+  </div>
+  <script type="module" src="js/contact.js"></script>
+</body>
+</html>

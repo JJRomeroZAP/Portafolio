@@ -1,0 +1,12 @@
+{
+  "logo": {
+    "short": "JR",
+    "name": "Jesús Romero",
+    "apiEndpoint": "/api/site/logo"
+  },
+  "social": {
+    "instagram": "#",
+    "behance": "#",
+    "artstation": "#"
+  }
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "character-001",
+    "title": "Creature Notes",
+    "category": "character-design",
+    "categoryLabel": "Diseño de Personaje",
+    "year": "2026",
+    "mark": "01",
+    "accent": "#ffbf16",
+    "background": "#171717",
+    "role": "Character design / Illustration",
+    "tools": ["Photoshop", "Procreate"],
+    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
+    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "images": [
+      { "mark": "A", "background": "#ffbf16" },
+      { "mark": "B", "background": "#2798e8" },
+      { "mark": "C", "background": "#171717" }
+    ]
+  },
+  {
+    "id": "illustration-001",
+    "title": "Nocturnal Atlas",
+    "category": "illustration",
+    "categoryLabel": "Ilustración",
+    "year": "2026",
+    "mark": "02",
+    "accent": "#2798e8",
+    "background": "#2798e8",
+    "role": "Illustration",
+    "tools": ["Photoshop", "Procreate"],
+    "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
+    "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
+    "images": [
+      { "mark": "A", "background": "#171717" },
+      { "mark": "B", "background": "#ffffff" },
+      { "mark": "C", "background": "#ffbf16" }
+    ]
+  },
+  {
+    "id": "3d-001",
+    "title": "Soft Machine",
+    "category": "3d",
+    "categoryLabel": "Modelado 3D",
+    "year": "2025",
+    "mark": "03",
+    "accent": "#ffbf16",
+    "background": "#dededb",
+    "role": "3D / Look development",
+    "tools": ["Blender", "Photoshop"],
+    "description": "Estudio de volumen y materiales para un objeto-personaje de lenguaje gráfico simple.",
+    "story": "Placeholder de proyecto 3D. El backend podrá entregar rutas a renders, turnarounds y breakdowns del proceso.",
+    "images": [
+      { "mark": "A", "background": "#2798e8" },
+      { "mark": "B", "background": "#dededb" },
+      { "mark": "C", "background": "#171717" }
+    ]
+  },
+  {
+    "id": "animation-001",
+    "title": "Tiny Motion",
+    "category": "animation",
+    "categoryLabel": "Animación",
+    "year": "2025",
+    "mark": "04",
+    "accent": "#2798e8",
+    "background": "#171717",
+    "role": "Animation / Motion design",
+    "tools": ["After Effects", "Photoshop"],
+    "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
+    "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
+    "images": [
+      { "mark": "A", "background": "#ffbf16" },
+      { "mark": "B", "background": "#2798e8" }
+    ]
+  },
+  {
+    "id": "illustration-002",
+    "title": "Color Stories",
+    "category": "illustration",
+    "categoryLabel": "Ilustración",
+    "year": "2025",
+    "mark": "05",
+    "accent": "#171717",
+    "background": "#ffbf16",
+    "role": "Illustration",
+    "tools": ["Procreate", "Photoshop"],
+    "description": "Estudios de color y composición para escenas con narrativa visual inmediata.",
+    "story": "Placeholder pensado para probar una galería con imágenes de proporciones variables y una descripción editorial.",
+    "images": [
+      { "mark": "A", "background": "#171717" },
+      { "mark": "B", "background": "#2798e8" }
+    ]
+  },
+  {
+    "id": "character-002",
+    "title": "Odd Friends",
+    "category": "character-design",
+    "categoryLabel": "Diseño de Personaje",
+    "year": "2024",
+    "mark": "06",
+    "accent": "#ffbf16",
+    "background": "#2798e8",
+    "role": "Character design",
+    "tools": ["Procreate", "Photoshop"],
+    "description": "Parejas de personajes construidas a partir de contraste de forma y personalidad.",
+    "story": "Placeholder para una serie de personajes. El sistema soporta tantos proyectos como entregue la API.",
+    "images": [
+      { "mark": "A", "background": "#ffffff" },
+      { "mark": "B", "background": "#ffbf16" }
+    ]
+  }
+]
