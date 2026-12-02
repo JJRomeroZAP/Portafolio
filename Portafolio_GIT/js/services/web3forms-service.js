@@ -2,7 +2,7 @@ const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
 
 // Web3Forms Access Key is intentionally public in the browser.
 // Replace the placeholder with the Access Key from your Web3Forms dashboard.
-const WEB3FORMS_ACCESS_KEY = 'YOUR_WEB3FORMS_ACCESS_KEY';
+const WEB3FORMS_ACCESS_KEY = '2e58d207-e819-4398-abac-92fcbaca8930';
 
 function getSuccessRedirect() {
   const url = new URL('contact.html', window.location.href);
@@ -53,6 +53,6 @@ function setHiddenField(form, name, value) {
 export function hasConfiguredAccessKey() {
   return Boolean(
     WEB3FORMS_ACCESS_KEY &&
-    WEB3FORMS_ACCESS_KEY !== 'YOUR_WEB3FORMS_ACCESS_KEY'
+    WEB3FORMS_ACCESS_KEY !== '2e58d207-e819-4398-abac-92fcbaca8930'
   );
 }
