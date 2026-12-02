@@ -67,3 +67,7 @@ The reference site uses a compact category-driven navigation (Illustration, Post
 ## Entry point
 
 The portfolio now opens from `welcome.html`, a minimal visual landing screen that routes to Work, About and Contact. `index.html` is the visual Work/Gallery section.
+
+## Web3Forms + Cloudflare
+
+La integración del formulario de contacto está documentada en `WEB3FORMS_CLOUDFLARE.md`. El formulario usa el POST HTML nativo de Web3Forms para evitar el preflight CORS del `fetch()` y conserva hCaptcha gratuito.
