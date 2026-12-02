@@ -1,58 +1,42 @@
 const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
 
-// Web3Forms Access Key is intentionally public in the browser.
-// Replace the placeholder with the Access Key from your Web3Forms dashboard.
+// Web3Forms Access Key.
+// It is intentionally kept client-side: Web3Forms documents this key as public,
+// not as a secret API credential. Replace the placeholder with your real key.
 const WEB3FORMS_ACCESS_KEY = '2e58d207-e819-4398-abac-92fcbaca8930';
 
-function getSuccessRedirect() {
-  const url = new URL('contact.html', window.location.href);
-  url.searchParams.set('sent', '1');
-  return url.href;
-}
-
-export function prepareContactForm(form) {
-  if (!form) throw new Error('No se encontró el formulario de contacto.');
-
-  form.method = 'POST';
-  form.action = WEB3FORMS_ENDPOINT;
-
-  setHiddenField(form, 'access_key', WEB3FORMS_ACCESS_KEY);
-  setHiddenField(form, 'subject', 'Nuevo mensaje desde el portafolio de Jesús Romero');
-  setHiddenField(form, 'from_name', 'Portafolio Jesús Romero');
-  setHiddenField(form, 'replyto', form.elements.email?.value || '');
-  setHiddenField(form, 'redirect', getSuccessRedirect());
-
-  // Web3Forms recommends this optional hidden honeypot in addition to hCaptcha.
-  let botcheck = form.querySelector('input[name="botcheck"]');
-  if (!botcheck) {
-    botcheck = document.createElement('input');
-    botcheck.type = 'checkbox';
-    botcheck.name = 'botcheck';
-    botcheck.tabIndex = -1;
-    botcheck.autocomplete = 'off';
-    botcheck.style.display = 'none';
-    form.appendChild(botcheck);
+export async function submitContactForm(form) {
+  if (WEB3FORMS_ACCESS_KEY.startsWith('REPLACE_')) {
+    throw new Error('Falta configurar la Access Key de Web3Forms.');
   }
 
-  return form;
-}
+  const formData = new FormData(form);
+  const email = String(formData.get('email') || '').trim();
 
-function setHiddenField(form, name, value) {
-  let field = form.querySelector(`input[name="${name}"]`);
+  formData.set('access_key', WEB3FORMS_ACCESS_KEY);
+  formData.set('subject', 'Nuevo mensaje desde el portafolio de Jesús Romero');
+  formData.set('from_name', 'Portafolio Jesús Romero');
+  formData.set('replyto', email);
 
-  if (!field) {
-    field = document.createElement('input');
-    field.type = 'hidden';
-    field.name = name;
-    form.appendChild(field);
+  const response = await fetch(WEB3FORMS_ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/json'
+    },
+    body: JSON.stringify(Object.fromEntries(formData))
+  });
+
+  let result = null;
+  try {
+    result = await response.json();
+  } catch {
+    throw new Error('Web3Forms devolvió una respuesta no válida.');
   }
 
-  field.value = value;
-}
+  if (!response.ok || !result?.success) {
+    throw new Error(result?.message || 'No fue posible enviar el formulario.');
+  }
 
-export function hasConfiguredAccessKey() {
-  return Boolean(
-    WEB3FORMS_ACCESS_KEY &&
-    WEB3FORMS_ACCESS_KEY !== '2e58d207-e819-4398-abac-92fcbaca8930'
-  );
+  return result;
 }

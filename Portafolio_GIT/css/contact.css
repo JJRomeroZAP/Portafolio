@@ -15,7 +15,22 @@
 .form-note { min-height: 24px; color: var(--gray-500); margin: 0; }
 @media (max-width: 800px) { .contact-hero { grid-template-columns: 1fr; gap: 40px; } }
 
-
-.contact-form .h-captcha { margin-top: 4px; }
-.form-note--success { color: #55d88a; }
-.form-note--error { color: #ff6b6b; }
+.contact-form__captcha {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.contact-form__captcha .h-captcha {
+  max-width: 100%;
+}
+.contact-form__captcha iframe {
+  max-width: 100%;
+}
+.contact-form button:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+.form-note[data-state="success"] { color: var(--blue); }
+.form-note[data-state="error"] { color: var(--yellow); }
+.form-note[data-state="loading"] { color: var(--gray-400); }

@@ -19,7 +19,7 @@ export async function renderNavbar() {
           </div>
         </div>
         <a href="about.html">About</a>
-        <a href="contact.html">Contacto</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </header>`;
 
