@@ -17,7 +17,7 @@
     <main>
       <section class="contact-hero section-shell">
         <div class="contact-hero__copy reveal">
-          <p class="eyebrow">Contacto</p>
+          <p class="eyebrow">Contact</p>
           <h1>Let's make<br><span class="accent-blue">something.</span></h1>
           <p class="lead">Para proyectos de ilustración, diseño de personajes, 3D o animación, escribe y cuéntame qué tienes en mente.</p>
         </div>
@@ -33,6 +33,11 @@
           <label>Nombre<input required name="name" placeholder="Tu nombre" /></label>
           <label>Email<input required type="email" name="email" placeholder="tu@email.com" /></label>
           <label>Proyecto<textarea required name="message" rows="6" placeholder="Cuéntame sobre el proyecto..."></textarea></label>
+
+          <div class="contact-form__captcha" id="contact-captcha">
+            <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+          </div>
+
           <button class="button button--accent" type="submit">Enviar mensaje <span>↗</span></button>
           <p class="form-note" id="form-note" role="status"></p>
         </form>
@@ -40,6 +45,7 @@
     </main>
     <div data-component="footer"></div>
   </div>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
   <script type="module" src="js/contact.js"></script>
 </body>
 </html>
