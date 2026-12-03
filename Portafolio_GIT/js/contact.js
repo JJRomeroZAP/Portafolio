@@ -7,6 +7,7 @@ import { submitContactForm } from './services/web3forms-service.js';
 
 await Promise.all([renderNavbar(), renderFooter()]);
 initAmbientBackground();
+initOptionalContactArt();
 
 const form = qs('#contact-form');
 const note = qs('#form-note');
@@ -26,6 +27,21 @@ form?.addEventListener('submit', async event => {
   if (submitButton) {
     submitButton.disabled = true;
     submitButton.setAttribute('aria-busy', 'true');
+  }
+
+  const firstName = form.querySelector('[name="first_name"]')?.value?.trim() || '';
+  const lastName = form.querySelector('[name="last_name"]')?.value?.trim() || '';
+  const nameField = form.querySelector('[name="name"]');
+
+  // Web3Forms recibe un único campo `name`. Se conserva la UI de First/Last name.
+  if (!nameField) {
+    const hiddenName = document.createElement('input');
+    hiddenName.type = 'hidden';
+    hiddenName.name = 'name';
+    hiddenName.value = [firstName, lastName].filter(Boolean).join(' ');
+    form.appendChild(hiddenName);
+  } else {
+    nameField.value = [firstName, lastName].filter(Boolean).join(' ');
   }
 
   note.textContent = 'Enviando mensaje…';
@@ -54,5 +70,28 @@ form?.addEventListener('submit', async event => {
     }
   }
 });
+
+async function initOptionalContactArt() {
+  const container = qs('#contact-art');
+  if (!container) return;
+
+  try {
+    const response = await fetch('./data/site.json', { cache: 'no-store' });
+    if (!response.ok) return;
+
+    const site = await response.json();
+    const imageUrl = site?.media?.contactArtUrl?.trim();
+    if (!imageUrl) return;
+
+    const image = document.createElement('img');
+    image.src = imageUrl;
+    image.alt = 'Imagen de contacto';
+    image.loading = 'lazy';
+    container.replaceChildren(image);
+    container.hidden = false;
+  } catch (error) {
+    console.warn('No se pudo cargar la imagen opcional de contacto.', error);
+  }
+}
 
 initReveal();

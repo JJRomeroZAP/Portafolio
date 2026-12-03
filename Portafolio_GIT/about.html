@@ -15,36 +15,61 @@
   <div id="app">
     <div data-component="navbar"></div>
     <main>
-      <section class="about-hero section-shell">
-        <div class="about-hero__copy reveal">
+      <section class="about-intro section-shell">
+        <div class="about-copy reveal">
           <p class="eyebrow">About</p>
-          <h1>Ideas que<br><span class="accent-yellow">se vuelven personajes.</span></h1>
-          <p class="lead">Jesús Romero es ilustrador y artista de personajes. Este sitio está pensado como una galería viva: una colección de imágenes, procesos y proyectos que pueden crecer con el tiempo.</p>
+          <h1>Illustrator<br><span class="accent-yellow">&amp; Character Artist.</span></h1>
+          <div class="about-bio">
+            <p>Desde joven he estado inmiscuido en el mundo del arte por parte de mi abuelo y hermano. La animacion y el cine siempre han sido mis pasiones.</p>
+            <p>En 2020 curse por la universidad UDEM en Monterrey en la carrera de Animacion, y en 2023 entre a la Universidad Amerike en Guadalajara en la carrera de Creacion Artistica para Videojuegos. Me enfoco en la ilustracion y el diseño de eprsonaje enfocado en la animacion 2D.</p>
+            <p>Este portafolio reúne proyectos, procesos y experimentos realizados a lo largo de mi práctica creativa.</p>
+          </div>
         </div>
-        <div class="portrait-card reveal reveal--delay" aria-label="Retrato artístico">
-          <img class="portrait-card__image" src="" alt="Retrato de Jesús Romero" />
-          <div class="portrait-card__label">JR / 01</div>
+
+        <div class="about-portrait reveal reveal--delay">
+          <div class="portrait-frame" id="portrait-frame" hidden>
+            <img class="portrait-image" id="portrait-image" src="" alt="Retrato de Jesús Romero" />
+          </div>
         </div>
       </section>
 
-      <section class="about-grid section-shell">
-        <div class="info-block reveal">
+      <section class="about-details section-shell">
+        <div class="detail-block reveal">
           <p class="eyebrow">Focus</p>
-          <h2>Illustration<br>Character Design<br>3D<br>Animation</h2>
+          <h2>Illustration<br>Character Design<br>Animation</h2>
         </div>
-        <div class="info-block reveal">
+        <div class="detail-block reveal">
           <p class="eyebrow">Approach</p>
-          <p>La dirección visual mezcla sensibilidad editorial, personajes expresivos y movimiento ambiental. La interfaz deja que el artwork sea el protagonista y utiliza color y animación como acentos.</p>
+          <p>Me gusta mezclar conceptos opuestos o contradictorios. Mezclar lo lindo y tierno con el horror es una de mis pásiones. Me inspiro de el celshading y los renders suaves para hacer mi arte. </p>
         </div>
-        <div class="info-block reveal">
+        <div class="detail-block reveal">
           <p class="eyebrow">Tools</p>
-          <ul class="plain-list"><li>Photoshop</li><li>Procreate</li><li>Blender / 3D</li><li>After Effects</li><li>Vanilla JavaScript</li></ul>
+          <ul class="plain-list"><li>Photoshop</li><li>Toon Boom Harmony</li><li>Premiere</li></ul>
         </div>
       </section>
 
-      <section class="collaborators section-shell reveal">
-        <div class="section-heading"><div><p class="eyebrow">Collaborators</p><h2>Personas y estudios</h2></div></div>
-        <div class="collaborator-track" id="collaborators"></div>
+      <section class="about-gallery section-shell reveal" id="about-gallery-section" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow">Selected work</p><h2>Recent images</h2></div>
+        </div>
+        <div class="about-gallery__track" id="about-gallery"></div>
+      </section>
+
+      <section class="about-socials section-shell reveal" aria-label="Redes sociales">
+        <div class="about-socials__inner">
+          <a href="https://www.youtube.com/@JJRomeroArt" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.9 2.9 0 0 0-2.04-2.05C17.76 4.65 12 4.65 12 4.65s-5.76 0-7.56.5A2.9 2.9 0 0 0 2.4 7.2 30 30 0 0 0 1.9 12a30 30 0 0 0 .5 4.8 2.9 2.9 0 0 0 2.04 2.05c1.8.5 7.56.5 7.56.5s5.76 0 7.56-.5a2.9 2.9 0 0 0 2.04-2.05 30 30 0 0 0 .5-4.8 30 30 0 0 0-.5-4.8ZM10 15.35v-6.7L16 12l-6 3.35Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/jjromeroart/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.5" cy="6.7" r="1.1" class="icon-fill"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@jjromeroart" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.2 3h3.1c.3 1.8 1.3 3.1 3 3.8v3.1a8.5 8.5 0 0 1-3-.9v6.1a5.8 5.8 0 1 1-5.8-5.8c.3 0 .7 0 1 .1v3.1a2.8 2.8 0 1 0 1.8 2.6V3Z"/></svg>
+          </a>
+          <a href="https://www.artstation.com/jjromeroart" target="_blank" rel="noopener noreferrer" aria-label="ArtStation">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.08 5.2 2.25 15.3h5.1l5.8-10.1H8.08Zm1.68 0 3.03 5.27h5.88l-3.04-5.27H9.76ZM7.34 16.7l1.37 2.1h7.48l-1.28-2.1H7.34Zm8.47-5.25 3.9 6.55h2.04l-3.88-6.55h-2.06Z"/></svg>
+          </a>
+        </div>
       </section>
     </main>
     <div data-component="footer"></div>

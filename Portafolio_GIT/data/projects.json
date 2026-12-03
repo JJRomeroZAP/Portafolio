@@ -12,8 +12,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
-    "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
+    "description": "Arte para el poster de Demo Day Amerike 2026 Invierno.",
+    "story": "",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_04_01.jpg",
@@ -42,8 +42,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
-    "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
+    "description": "Fanart de la serie Wednesday de Netflix.",
+    "story": "",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_02_01.jpg",
@@ -72,8 +72,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
-    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "description": "Diseño de personajes para El Canto del Tecolote.",
+    "story": "Diseños hechos para un proyecto escolar.",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_01_01.jpg",
@@ -98,8 +98,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
-    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "description": "Diseño de personajes de Young Blood.",
+    "story": "Diseños para el proyecto personal Young Blood. Originalemtne llamado The Humanitarian Vampire, hecho para una iniciativa de Pixelatl. Aun en proceso.",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_03_01.jpg",
@@ -132,8 +132,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
-    "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
+    "description": "Fanart del video musical de la cancion The Cure de Olivia Rodrigo.",
+    "story": "",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_01_01.jpg",
@@ -162,8 +162,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
-    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "description": "Exploración de personaje para una idea de cortometraje.",
+    "story": "",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_02_01.jpg",
@@ -188,8 +188,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Una colección de escenas atmosféricas construidas alrededor de contraste, silueta y textura.",
-    "story": "Placeholder de una serie editorial. La vista de proyecto está diseñada para soportar una imagen de portada y una secuencia de imágenes de proceso o entregables finales.",
+    "description": "Fanart de la serie animada Knights of Guinivere.",
+    "story": "",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_03_01.jpg",
@@ -218,8 +218,8 @@
     "tools": [
       "Toon Boom Harmony"
     ],
-    "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
-    "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
+    "description": "Animatic del cortometraje animado Walking the Line.",
+    "story": "Walking the Line es un proyecto escolar.",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_03.mp4",
@@ -243,8 +243,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
-    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "description": "Diseños de personajes para el corto Walking the Line.",
+    "story": "Diseños creados apra el proyecto escolar Walking the Line.",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_05_01.png",
@@ -273,8 +273,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Exploración de siluetas, lenguaje corporal y color para una pequeña familia de criaturas.",
-    "story": "Proyecto placeholder para demostrar la estructura data-driven. En producción, este contenido puede provenir de un CMS o de un endpoint REST sin modificar el componente de proyecto.",
+    "description": "Diseños de personajes para el proyecto animado Sol y Luna.",
+    "story": "Diseños para el proyecto personal Sol y Luna, hecho para una iniciativa de Pixelatl. Aun en proceso.",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_04_01.jpg",
@@ -295,6 +295,60 @@
     ]
   },
   {
+    "id": "character-006",
+    "title": "Loveliest Catch Characters",
+    "category": "character-design",
+    "categoryLabel": "Diseño de Personaje",
+    "year": "2023",
+    "mark": "",
+    "accent": "#ffbf16",
+    "background": "#171717",
+    "role": "Character design",
+    "tools": [
+      "Photoshop"
+    ],
+    "description": "Diseño de personajes de la novela visual Loveliest Catch.",
+    "story": "Personajes apra una novela visual, proyecto escolar.",
+    "images": [
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_01.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_02.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_03.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_04.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_05.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_06.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_07.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_08.jpg",
+        "type": "image"
+      },
+      {
+        "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/char-des_06_09.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
     "id": "animation-002",
     "title": "Bomb Devil",
     "category": "animation",
@@ -307,8 +361,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
-    "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
+    "description": "Animacion hecha para un proyecto escolar.",
+    "story": "",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_01.mp4",
@@ -332,8 +386,8 @@
     "tools": [
       "Photoshop"
     ],
-    "description": "Pruebas de movimiento para personajes y elementos gráficos en ciclos cortos.",
-    "story": "Placeholder para una pieza animada. En producción, la API puede devolver una URL de video, poster y metadatos de reproducción.",
+    "description": "Practica de animacion.",
+    "story": "",
     "images": [
       {
         "url": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/anim_02.mp4",

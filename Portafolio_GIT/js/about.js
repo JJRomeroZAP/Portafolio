@@ -9,13 +9,32 @@ await Promise.all([renderNavbar(), renderFooter()]);
 initAmbientBackground();
 
 try {
-  const media = await SiteService.getMedia();
-  const portrait = qs('.portrait-card__image');
-  if (portrait && media.portraitUrl) portrait.src = escapeHTML(media.portraitUrl);
+  const site = await SiteService.getSite();
+  const media = site.media || {};
+  const portraitUrl = media.aboutArtUrl || media.portraitUrl || '';
+  const frame = qs('#portrait-frame');
+  const portrait = qs('#portrait-image');
+  const placeholder = qs('#portrait-placeholder');
+
+  if (portrait && frame && portraitUrl) {
+    portrait.src = portraitUrl;
+    frame.hidden = false;
+    if (placeholder) placeholder.hidden = true;
+  }
+
+  const gallery = qs('#about-gallery');
+  const gallerySection = qs('#about-gallery-section');
+  const galleryUrls = Array.isArray(media.aboutGalleryUrls) ? media.aboutGalleryUrls.filter(Boolean) : [];
+
+  if (gallery && gallerySection && galleryUrls.length) {
+    gallery.innerHTML = galleryUrls.slice(0, 8).map((url, index) => `
+      <div class="about-gallery__item">
+        <img src="${escapeHTML(url)}" alt="Selected work ${index + 1}" loading="lazy">
+      </div>`).join('');
+    gallerySection.hidden = false;
+  }
 } catch (error) {
-  console.warn('Portrait: usando placeholder visual.', error);
+  console.warn('About media: usando placeholders visuales.', error);
 }
 
-const collaborators = ['Studio Norte', 'Righteous Robot', 'Inspiranimation', 'Nicolas Delort', 'Creative Friends', 'Independent Artists'];
-qs('#collaborators').innerHTML = collaborators.map(name => `<span class="collaborator">${name}</span>`).join('');
 initReveal();

@@ -10,7 +10,10 @@
     "artstation": "#"
   },
   "media": {
+    "contactArtUrl": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/contact_01.png",
     "welcomeArtUrl": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/ilus_03_01.jpg",
-    "portraitUrl": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/prof_01.jpg"
+    "portraitUrl": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/prof_01.jpg",
+    "aboutArtUrl": "https://mxxyuxrryjidfdawnjke.supabase.co/storage/v1/object/public/Proyectos/prof_01.jpg",
+    "aboutGalleryUrls": []
   }
 }

@@ -14,35 +14,75 @@
   <div id="ambient-background" aria-hidden="true"></div>
   <div id="app">
     <div data-component="navbar"></div>
+
     <main>
-      <section class="contact-hero section-shell">
-        <div class="contact-hero__copy reveal">
-          <p class="eyebrow">Contact</p>
-          <h1>Let's make<br><span class="accent-blue">something.</span></h1>
-          <p class="lead">Para proyectos de ilustración, diseño de personajes, 3D o animación, escribe y cuéntame qué tienes en mente.</p>
-        </div>
-        <div class="contact-card reveal reveal--delay">
-          <p class="eyebrow">Email</p>
-          <a class="contact-email" href="mailto:jjromeroart@gmail.com">jjromeroart@gmail.com</a>
-          <div class="contact-links"><a href="https://www.instagram.com/jjromeroart/">Instagram ↗</a><a href="https://www.behance.net/jesusromeropuga">Behance ↗</a><a href="https://www.artstation.com/jjromeroart">ArtStation ↗</a></div>
-        </div>
-      </section>
-
-      <section class="contact-form-wrap section-shell reveal">
-        <form class="contact-form" id="contact-form">
-          <label>Nombre<input required name="name" placeholder="Tu nombre" /></label>
-          <label>Email<input required type="email" name="email" placeholder="tu@email.com" /></label>
-          <label>Proyecto<textarea required name="message" rows="6" placeholder="Cuéntame sobre el proyecto..."></textarea></label>
-
-          <div class="contact-form__captcha" id="contact-captcha">
-            <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+      <section class="contact-page section-shell">
+        <div class="contact-content reveal">
+          <div class="contact-intro">
+            <p class="eyebrow">Contact</p>
+            <h1>Say <span class="accent-blue">Hello!</span></h1>
+            <p class="contact-intro__text">Pongamonos en contacto.</p>
           </div>
 
-          <button class="button button--accent" type="submit">Enviar mensaje <span>↗</span></button>
-          <p class="form-note" id="form-note" role="status"></p>
-        </form>
+          <form class="contact-form" id="contact-form">
+            <div class="contact-form__row">
+              <label>
+                <span>First name <b>*</b></span>
+                <input required name="first_name" autocomplete="given-name" />
+              </label>
+              <label>
+                <span>Last name</span>
+                <input name="last_name" autocomplete="family-name" />
+              </label>
+            </div>
+
+            <label>
+              <span>Email <b>*</b></span>
+              <input required type="email" name="email" autocomplete="email" />
+            </label>
+
+            <label>
+              <span>Write a message</span>
+              <textarea required name="message" rows="5"></textarea>
+            </label>
+
+            <div class="contact-form__captcha" id="contact-captcha">
+              <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+            </div>
+
+            <div class="contact-form__actions">
+              <button class="button button--contact" type="submit">Submit</button>
+              <p class="form-note" id="form-note" role="status"></p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-visual reveal reveal--delay">
+          <!--
+            Imagen opcional: contact.js la mostrará automáticamente si
+            `contactArtUrl` en data/site.json contiene una URL.
+            Déjalo vacío si no quieres mostrar ninguna imagen.
+          -->
+          <div class="contact-art" id="contact-art" hidden></div>
+
+          <div class="contact-socials" aria-label="Redes sociales">
+            <a href="https://www.youtube.com/@JJRomeroArt" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.9 2.9 0 0 0-2.04-2.05C17.76 4.65 12 4.65 12 4.65s-5.76 0-7.56.5A2.9 2.9 0 0 0 2.4 7.2 30 30 0 0 0 1.9 12a30 30 0 0 0 .5 4.8 2.9 2.9 0 0 0 2.04 2.05c1.8.5 7.56.5 7.56.5s5.76 0 7.56-.5a2.9 2.9 0 0 0 2.04-2.05 30 30 0 0 0 .5-4.8 30 30 0 0 0-.5-4.8ZM10 15.35v-6.7L16 12l-6 3.35Z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/jjromeroart/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.5" cy="6.7" r="1.1" class="icon-fill"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@jjromeroart" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.2 3h3.1c.3 1.8 1.3 3.1 3 3.8v3.1a8.5 8.5 0 0 1-3-.9v6.1a5.8 5.8 0 1 1-5.8-5.8c.3 0 .7 0 1 .1v3.1a2.8 2.8 0 1 0 1.8 2.6V3Z"/></svg>
+            </a>
+            <a href="https://www.artstation.com/jjromeroart" target="_blank" rel="noopener noreferrer" aria-label="ArtStation">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.08 5.2 2.25 15.3h5.1l5.8-10.1H8.08Zm1.68 0 3.03 5.27h5.88l-3.04-5.27H9.76ZM7.34 16.7l1.37 2.1h7.48l-1.28-2.1H7.34Zm8.47-5.25 3.9 6.55h2.04l-3.88-6.55h-2.06Z"/></svg>
+            </a>
+          </div>
+        </aside>
       </section>
     </main>
+
     <div data-component="footer"></div>
   </div>
   <script src="https://web3forms.com/client/script.js" async defer></script>
